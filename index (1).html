@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fouad Koussa — HR Generalist & Legal Compliance Specialist</title>
+<meta name="description" content="Portfolio of Fouad Koussa, HR Generalist in Beirut: talent acquisition, performance, Lebanese labour law compliance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF8F5;--ink:#141B29;--mut:#4A5568;--gold:#B8860B;--terra:#C05621;--card:rgba(255,255,255,.85);--line:rgba(20,27,41,.12);--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--sans);overflow-x:hidden}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:600}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:12px}
+.lead{color:var(--mut);max-width:60ch;margin-bottom:36px}
+.card{background:var(--card);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(20,27,41,.35)}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);font:500 .95rem var(--sans);text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn.pri:hover{background:var(--terra);border-color:var(--terra)}
+.btn:not(.pri):hover{background:var(--ink);color:var(--bg)}
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(250,248,245,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:700 1.2rem var(--serif);text-decoration:none;color:var(--gold)}
+.links{display:flex;gap:26px}
+.links a{text-decoration:none;color:var(--mut);font-weight:500;font-size:.95rem;transition:color .2s}
+.links a:hover{color:var(--terra)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px auto;transition:transform .25s,opacity .25s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:760px){.burger{display:block}
+.links{position:fixed;inset:64px 0 auto 0;flex-direction:column;gap:0;background:rgba(250,248,245,.97);padding:8px 20px 20px;border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;pointer-events:none;transition:transform .3s,opacity .3s}
+.links.open{transform:none;opacity:1;pointer-events:auto}
+.links a{padding:14px 0;border-bottom:1px solid var(--line)}}
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 64px);display:flex;align-items:center;padding:60px 0;overflow:hidden}
+.grid-bg{position:absolute;inset:-20% 0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.5;-webkit-mask-image:radial-gradient(circle at 70% 40%,#000,transparent 70%);mask-image:radial-gradient(circle at 70% 40%,#000,transparent 70%);will-change:transform}
+.mono{position:absolute;right:4%;top:50%;margin-top:-170px;font:700 clamp(10rem,28vw,22rem)/1 var(--serif);color:var(--gold);opacity:.1;user-select:none;will-change:transform;pointer-events:none}
+.hero .wrap{position:relative}
+.hero .r{opacity:0;transform:translateY(24px);animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.badge{display:inline-block;padding:6px 14px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-weight:500;font-size:.85rem;margin-bottom:22px}
+.hero h1{font-size:clamp(3rem,10vw,6rem);letter-spacing:-.02em;font-weight:700}
+.hero h2.sub{font:500 clamp(1.05rem,2.4vw,1.4rem) var(--sans);color:var(--terra);margin:14px 0 20px}
+.hero p.sum{max-width:58ch;color:var(--mut);font-size:1.1rem;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* metrics */
+.metrics{padding:0 0 20px}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.m{padding:26px 20px}
+.m b{display:block;font:700 clamp(2.2rem,5vw,3rem)/1 var(--serif);color:var(--ink)}
+.m span{color:var(--mut);font-size:.92rem}
+@media(max-width:760px){.mgrid{grid-template-columns:1fr 1fr}}
+/* timeline */
+.tl{position:relative;padding-left:34px}
+.tl::before,.tl .prog{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--line)}
+.tl .prog{background:linear-gradient(var(--gold),var(--terra));transform-origin:top;transform:scaleY(0);bottom:0}
+.role{position:relative;margin-bottom:18px;cursor:pointer;padding:0}
+.role::before{content:"";position:absolute;left:-33px;top:28px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--gold);transition:background .25s,transform .25s}
+.role.open::before{background:var(--terra);border-color:var(--terra);transform:scale(1.25)}
+.role button{all:unset;box-sizing:border-box;display:block;width:100%;padding:22px 24px;cursor:pointer}
+.role button:focus-visible{outline:2px solid var(--terra);border-radius:14px}
+.role h3{font-size:1.25rem}
+.role .meta{color:var(--mut);font-size:.92rem;margin-top:4px}
+.role .meta i{font-style:normal;color:var(--terra);font-weight:500}
+.det{max-height:0;opacity:0;overflow:hidden;transition:max-height .5s ease,opacity .4s ease}
+.role.open .det{opacity:1}
+.det ul{padding:0 24px 22px 44px;color:var(--mut)}
+.det li{margin-bottom:8px}
+/* hub */
+.hub{padding:0;overflow:hidden}
+.tabs{display:flex;gap:6px;padding:12px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{flex:0 0 auto;padding:10px 16px;border:0;border-radius:999px;background:transparent;font:500 .9rem var(--sans);color:var(--mut);cursor:pointer;transition:background .2s,color .2s}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.pane{display:none;padding:26px;animation:fade .4s}
+.pane.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.pane h3{font-size:1.2rem;margin-bottom:4px}
+.pane p.d{color:var(--mut);margin-bottom:20px;font-size:.95rem}
+.bar{margin-bottom:16px}
+.bar div.l{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:6px}
+.track{height:10px;background:rgba(20,27,41,.08);border-radius:99px;overflow:hidden}
+.fill{height:100%;width:100%;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--terra));transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.pane.on .fill{transform:scaleX(var(--v))}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-weight:500}
+.tw{overflow-x:auto}
+.st{display:inline-block;padding:3px 11px;border-radius:99px;font-size:.8rem;font-weight:500}
+.ok{background:#e3f1e6;color:#1f6b36}.wait{background:#fbf0d4;color:#8a6209}.miss{background:#f8e0d6;color:#a03d12}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+.donut{width:min(200px,100%);margin:auto;display:block}
+.donut circle{fill:none;stroke-width:16}
+.donut .arc{stroke:var(--terra);stroke-linecap:round;stroke-dasharray:314;stroke-dashoffset:314;transition:stroke-dashoffset 1.3s cubic-bezier(.2,.7,.2,1);transform:rotate(-90deg);transform-origin:50% 50%}
+.pane.on .arc{stroke-dashoffset:calc(314 - 314*.92)}
+@media(max-width:640px){.kpis{grid-template-columns:1fr}}
+.steps{list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:14px 16px 14px 56px;margin-bottom:10px;border:1px solid var(--line);border-radius:12px;background:#fff;opacity:0;transform:translateY(10px)}
+.pane.on .steps li{animation:up .5s forwards}
+.pane.on .steps li:nth-child(2){animation-delay:.12s}.pane.on .steps li:nth-child(3){animation-delay:.24s}.pane.on .steps li:nth-child(4){animation-delay:.36s}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.steps li.h::before{background:var(--terra)}
+.steps b{display:block}.steps span{color:var(--mut);font-size:.9rem}
+/* skills */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.filters button{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);font:500 .9rem var(--sans);cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.filters button:hover{transform:translateY(-2px)}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{padding:8px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:.92rem;transition:transform .3s,opacity .3s,border-color .2s}
+.pill:hover{border-color:var(--gold)}
+.pill.hide{display:none}
+.pill.fade{opacity:0;transform:scale(.9)}
+/* edu */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.two .card{padding:26px}
+.two h3{font-size:1.2rem;margin-bottom:14px}
+.two li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line)}
+.two li:last-child{border:0}
+.two li small{display:block;color:var(--mut)}
+footer{padding:60px 0 40px;border-top:1px solid var(--line);text-align:center}
+footer p{color:var(--mut);margin:10px 0 22px}
+footer .cta{justify-content:center}
+@media print{nav,.grid-bg,.mono,.hero .cta,footer .cta,.tabs{display:none}section{padding:28px 0}.det{max-height:none!important;opacity:1!important}.card{box-shadow:none;break-inside:avoid}.hero{min-height:0}.hero .r{opacity:1;transform:none;animation:none}.pane{display:block!important;animation:none}.fill{transform:scaleX(var(--v))}.steps li{opacity:1;transform:none}.tl .prog{transform:scaleY(1)}.donut .arc{stroke-dashoffset:25}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}.hero .r,.steps li{opacity:1;transform:none}}
+.proj{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}.proj small{color:var(--mut)}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#top" aria-label="Fouad Koussa, home">FK</a>
+<button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+<div class="links" id="links"><a href="#experience">Experience</a><a href="#hub">HR Hub</a><a href="#croissant">HR System</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="grid-bg" data-par=".25"></div><div class="mono" data-par="-.12" aria-hidden="true">FK</div>
+<div class="wrap">
+<span class="badge r" style="animation-delay:0ms">Beirut, Lebanon</span>
+<h1 class="r" style="animation-delay:120ms">Fouad Koussa</h1>
+<h2 class="sub r" style="animation-delay:240ms">HR Generalist | Talent Acquisition | Performance & Development</h2>
+<p class="sum r" style="animation-delay:360ms">HR professional with five years of experience in HR planning, talent acquisition, employee development, and performance appraisal, supported by a background in Lebanese labour law and a Master's degree in Human Resources (in progress). Experienced in leading a team of 11 in a five-star hospitality environment.</p>
+<div class="cta r" style="animation-delay:480ms">
+<a class="btn pri" href="https://mail.google.com/mail/?view=cm&fs=1&to=koussafouad2003@gmail.com&su=Hello%20Fouad" target="_blank" rel="noopener">Email me</a>
+<a class="btn" href="https://wa.me/96171226087">WhatsApp +961 71 22 60 87</a>
+
+</div></div></header>
+
+<div class="metrics"><div class="wrap"><div class="mgrid" id="metrics">
+<div class="card m"><b data-t="5" data-s="+">0</b><span>Years HR & Legal Experience</span></div>
+<div class="card m"><b data-t="11">0</b><span>Team Members Led</span></div>
+<div class="card m"><b data-t="15">0</b><span>Employees Appraised Annually</span></div>
+<div class="card m"><b data-t="5" data-s="-Day">0</b><span>New-Hire Onboarding Ramp</span></div>
+</div></div></div>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2><p class="lead">HR, legal and floor leadership, from 2021 to today. Select a role to see what I own.</p>
+<div class="tl" id="tl"><div class="prog" id="prog"></div>
+<article class="card role"><button aria-expanded="false"><h3>HR Officer</h3><div class="meta">Croissant Farouk, Beirut · <i>2021 – Present</i></div></button><div class="det"><ul>
+<li>Prepared headcount and staffing plans with management, forecasting recruitment needs across 3 departments.</li>
+<li>Sourced, screened, and shortlisted candidates via job boards, LinkedIn, and referrals; coordinated interviews for 5 positions and supported offer negotiations.</li>
+<li>Ran the annual performance appraisal cycle for 15 employees (goal-setting, review meetings, written evaluations).</li>
+<li>Identified skill gaps and delivered 4 training sessions on workplace policies and customer service, tracking completion and impact.</li>
+<li>Managed new-hire onboarding, confidential employee relations, and HR administration (~30% of role: employee records and employment contracts).</li></ul></div></article>
+<article class="card role"><button aria-expanded="false"><h3>Legal Officer</h3><div class="meta">Croissant Farouk, Beirut · <i>2021 – Present</i></div></button><div class="det"><ul>
+<li>Ensured company documents and HR practices comply with Lebanese labour law and related regulations.</li>
+<li>Drafted, reviewed, and updated employment contracts, internal policies, and formal notices.</li>
+<li>Researched legal matters, advised management on compliance risks, and tracked legal reports and deadlines.</li></ul></div></article>
+<article class="card role"><button aria-expanded="false"><h3>Team Leader (Floor Manager Duties)</h3><div class="meta">Hotel Albergo (Relais &amp; Châteaux), Beirut · <i>2021 – Present</i></div></button><div class="det"><ul>
+<li>Led and developed a team of 11 (5 waiters and 6 runners) on a five-star service floor, executing full Floor Manager responsibilities.</li>
+<li>Onboarded and trained new joiners on service standards, menu knowledge, and guest etiquette, reducing settling-in time to 5 days.</li>
+<li>Planned shifts, allocated daily tasks, monitored attendance/punctuality, and conducted regular performance coaching.</li></ul></div></article>
+<article class="card role"><button aria-expanded="false"><h3>Field and Community Worker</h3><div class="meta">Dorcas NGO, Lebanon · <i>2020 – 2025</i></div></button><div class="det"><ul>
+<li>Supported community programs and field initiatives, strengthening cross-cultural communication, empathy, and teamwork.</li></ul></div></article>
+</div></div></section>
+
+<section id="hub"><div class="wrap">
+<h2>Case study: HR Hub</h2><p class="lead">A personal project that brings onboarding, records, KPIs and responsible AI into one workspace. The views below use sample data for a fictional company.</p>
+<div class="proj" style="margin:-14px 0 24px"><a class="btn pri" href="https://claude.ai/artifact/YPhHrQw9pFpL5J8i9JiBpW" target="_blank" rel="noopener">Try the live demo</a><small>Opens the full HR Hub app with sample data.</small></div>
+<div class="card hub">
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-p="0">Onboarding</button><button role="tab" aria-selected="false" data-p="1">Records</button><button role="tab" aria-selected="false" data-p="2">KPIs</button><button role="tab" aria-selected="false" data-p="3">Responsible AI</button></div>
+<div class="pane on" role="tabpanel"><h3>30/60/90-day onboarding tracker</h3><p class="d">Sample hire: Customer Service Associate, started 3 weeks ago.</p>
+<div class="bar"><div class="l"><span>Days 1–30: policies, systems, shadowing</span><span>85%</span></div><div class="track"><div class="fill" style="--v:.85"></div></div></div>
+<div class="bar"><div class="l"><span>Days 31–60: independent tasks, mid-point review</span><span>45%</span></div><div class="track"><div class="fill" style="--v:.45"></div></div></div>
+<div class="bar"><div class="l"><span>Days 61–90: goals, feedback, confirmation</span><span>10%</span></div><div class="track"><div class="fill" style="--v:.1"></div></div></div></div>
+<div class="pane" role="tabpanel"><h3>Employee records & document compliance</h3><p class="d">Each file shows what is complete and what needs action.</p>
+<div class="tw"><table><tr><th>Employee</th><th>Contract</th><th>ID copy</th><th>Policy sign-off</th></tr>
+<tr><td>Employee A</td><td><span class="st ok">Signed</span></td><td><span class="st ok">On file</span></td><td><span class="st ok">Signed</span></td></tr>
+<tr><td>Employee B</td><td><span class="st ok">Signed</span></td><td><span class="st wait">Pending</span></td><td><span class="st wait">Pending</span></td></tr>
+<tr><td>Employee C</td><td><span class="st wait">In review</span></td><td><span class="st miss">Missing</span></td><td><span class="st miss">Missing</span></td></tr></table></div></div>
+<div class="pane" role="tabpanel"><h3>HR KPI dashboard</h3><p class="d">Sample figures, updated monthly.</p>
+<div class="kpis"><div>
+<div class="bar"><div class="l"><span>Appraisals completed</span><span>100%</span></div><div class="track"><div class="fill" style="--v:1"></div></div></div>
+<div class="bar"><div class="l"><span>Training completion</span><span>88%</span></div><div class="track"><div class="fill" style="--v:.88"></div></div></div>
+<div class="bar"><div class="l"><span>Positions filled on time</span><span>70%</span></div><div class="track"><div class="fill" style="--v:.7"></div></div></div></div>
+<div><svg class="donut" viewBox="0 0 120 120" role="img" aria-label="92% retention"><circle cx="60" cy="60" r="50" stroke="rgba(20,27,41,.08)"/><circle class="arc" cx="60" cy="60" r="50"/><text x="60" y="66" text-anchor="middle" font-family="Fraunces,serif" font-size="24" font-weight="700" fill="#141B29">92%</text></svg><p style="text-align:center;color:var(--mut);font-size:.9rem;margin-top:8px">12-month retention</p></div></div></div>
+<div class="pane" role="tabpanel"><h3>Responsible-AI hiring policy</h3><p class="d">AI assists. People decide, and every step can be explained.</p>
+<ol class="steps"><li><b>AI drafts a shortlist summary</b><span>Based only on job-related criteria.</span></li><li class="h"><b>HR reviews every candidate</b><span>Human check for bias, errors and missing context.</span></li><li class="h"><b>Hiring manager decides</b><span>No automatic rejections or offers.</span></li><li><b>Decision is logged</b><span>Reasons recorded for audit and candidate feedback.</span></li></ol></div>
+</div></div></section>
+
+<section id="croissant"><div class="wrap">
+<h2>Project: HR system for Croissant al Farouk</h2><p class="lead">A mobile-first HR app designed for a 15-employee bakery business and built around Lebanese labour law. It is a working prototype that runs on sample data.</p>
+<div class="two">
+<div class="card"><h3>What it does</h3><ul style="padding:0">
+<li>Employee profile<small>Role, department, service length, team and who is absent today</small></li>
+<li>Vacation and sickness requests<small>Date-range calendar, live balance check, manager approval or rejection</small></li>
+<li>Attendance log<small>Daily in/out with overtime and undertime and a monthly summary</small></li>
+<li>Weekly schedule and HR panel<small>Shifts, holidays, staff list, payroll view</small></li></ul></div>
+<div class="card"><h3>Lebanese law built in</h3><ul style="padding:0">
+<li>Annual leave<small>15 days after one year of service, prorated before that (Art. 39)</small></li>
+<li>Working time and rest<small>8-hour day, 48-hour week, Sunday rest (Art. 31, 40)</small></li>
+<li>Overtime<small>Paid at +50% in the payroll calculation (Art. 34)</small></li>
+<li>NSSF<small>Employee and employer contributions as editable parameters</small></li></ul></div>
+</div>
+<div class="proj"><a class="btn pri" href="https://claude.ai/artifact/CbyKPbEHmh5JtHH5RXfdov" target="_blank" rel="noopener">Try the live demo</a><small>Fictional employees and random join dates. Pick Fouad Koussa at sign-in for the HR view.</small></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2><p class="lead">Filter by domain.</p>
+<div class="filters" role="group" aria-label="Filter skills"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="hr">HR & Talent</button><button aria-pressed="false" data-f="law">Lebanese Labour Law & Compliance</button><button aria-pressed="false" data-f="ops">Leadership & Operations</button></div>
+<div class="pills" id="pills">
+<span class="pill" data-c="hr">HR planning</span><span class="pill" data-c="hr">Talent acquisition</span><span class="pill" data-c="hr">Interviewing & offers</span><span class="pill" data-c="hr">Performance appraisal</span><span class="pill" data-c="hr">Training & development</span><span class="pill" data-c="hr">Onboarding</span><span class="pill" data-c="hr">Employee relations</span>
+<span class="pill" data-c="law">Lebanese labour law</span><span class="pill" data-c="law">Contract drafting</span><span class="pill" data-c="law">Compliance</span><span class="pill" data-c="law">Legal research</span><span class="pill" data-c="law">Document control</span><span class="pill" data-c="law">Internal policies</span>
+<span class="pill" data-c="ops">Team leadership</span><span class="pill" data-c="ops">Operations management</span><span class="pill" data-c="ops">Shift planning</span><span class="pill" data-c="ops">Coaching</span><span class="pill" data-c="ops">Customer service</span>
+</div></div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education & languages</h2><p class="lead">Law and human resources, plus certifications from respected organisations.</p>
+<div class="two">
+<div class="card"><h3>Education</h3><ul style="padding:0">
+<li>Master's in Human Resources<small>Lebanese University · In progress</small></li>
+<li>Master's in Law<small>Lebanese University · 2025 – 2026</small></li>
+<li>Bachelor's in Law<small>Lebanese University · 2020 – 2024</small></li></ul></div>
+<div class="card"><h3>Certifications</h3><ul style="padding:0">
+<li>Hospitality F&amp;B<small>Relais &amp; Châteaux · 2022</small></li>
+<li>GBV and Community Engagement<small>Oxfam · 2024</small></li>
+<li>First Aid and CPR<small>Red Cross · 2022</small></li>
+<li>Digital Marketing<small>Caritas · 2023</small></li></ul></div>
+<div class="card"><h3>Languages</h3><ul style="padding:0"><li>Arabic<small>Advanced</small></li><li>English<small>Intermediate</small></li><li>French<small>Elementary</small></li></ul></div>
+</div></div></section>
+
+<footer id="contact"><div class="wrap">
+<h2>Let's talk</h2><p>Open to HR Generalist and legal compliance roles in Beirut and remote.</p>
+<div class="cta"><a class="btn pri" href="https://mail.google.com/mail/?view=cm&fs=1&to=koussafouad2003@gmail.com&su=Hello%20Fouad" target="_blank" rel="noopener">koussafouad2003@gmail.com</a><a class="btn" href="https://wa.me/96171226087">+961 71 22 60 87</a></div>
+</div></footer>
+
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* nav */
+var b=document.querySelector('.burger'),l=document.getElementById('links');
+function tog(o){l.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+b.onclick=function(){tog(!l.classList.contains('open'))};
+l.addEventListener('click',function(e){if(e.target.tagName==='A')tog(false)});
+/* parallax + timeline progress */
+var par=document.querySelectorAll('[data-par]'),tl=document.getElementById('tl'),pr=document.getElementById('prog'),tk=false;
+function upd(){tk=false;var y=scrollY;
+if(!rm)par.forEach(function(e){e.style.transform='translate3d(0,'+(y*e.dataset.par)+'px,0)'});
+var r=tl.getBoundingClientRect(),p=(innerHeight*.6-r.top)/r.height;
+pr.style.transform='scaleY('+Math.min(1,Math.max(0,p))+')'}
+addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();
+/* counters */
+var m=document.getElementById('metrics');
+function count(e){var t=+e.dataset.t,s=e.dataset.s||'';
+if(rm){e.textContent=t+s;return}
+var st=null;(function f(n){st=st||n;var k=Math.min(1,(n-st)/1400),v=Math.round(t*(1-Math.pow(1-k,3)));e.textContent=v+s;if(k<1)requestAnimationFrame(f)})(performance.now())}
+new IntersectionObserver(function(en,o){if(en[0].isIntersecting){m.querySelectorAll('b').forEach(count);o.disconnect()}},{threshold:.4}).observe(m);
+/* accordion */
+var roles=document.querySelectorAll('.role');
+function setR(r,o){r.classList.toggle('open',o);var d=r.querySelector('.det');d.style.maxHeight=o?d.scrollHeight+'px':'0';r.querySelector('button').setAttribute('aria-expanded',o);setTimeout(upd,520)}
+roles.forEach(function(r){var bt=r.querySelector('button');
+bt.onclick=function(){setR(r,!r.classList.contains('open'))};
+r.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches&&!r.classList.contains('open'))setR(r,true)})});
+setR(roles[0],true);
+/* hub tabs */
+var tabs=document.querySelectorAll('.tabs button'),panes=document.querySelectorAll('.pane');
+tabs.forEach(function(t){t.onclick=function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===t)});panes.forEach(function(p,i){p.classList.toggle('on',i==t.dataset.p)})}});
+/* skills filter */
+var fb=document.querySelectorAll('.filters button'),pills=document.querySelectorAll('.pill');
+fb.forEach(function(x){x.onclick=function(){fb.forEach(function(y){y.setAttribute('aria-pressed',y===x)});var f=x.dataset.f;
+pills.forEach(function(p){var show=f==='all'||p.dataset.c===f;
+if(show){p.classList.remove('hide');requestAnimationFrame(function(){p.classList.remove('fade')})}
+else{p.classList.add('fade');setTimeout(function(){if(p.classList.contains('fade'))p.classList.add('hide')},rm?0:300)}})}});
+})();
+</script>
+</body>
+</html>
